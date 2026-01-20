@@ -1,0 +1,6 @@
+@ConcertApiJwt_HostAddress = http://localhost:5293
+
+GET {{ConcertApiJwt_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
